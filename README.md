@@ -8,4 +8,4 @@ Open `index.html` in a modern browser. Export features load their libraries from
 
 ## Deploy with GitHub Pages
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the site whenever changes are pushed to `main`. After the first successful workflow run, find the live URL under the repository's **Settings → Pages**.
+In the repository, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**. The workflow in `.github/workflows/pages.yml` then deploys the site whenever changes are pushed to `main`. Find the live URL under **Settings → Pages** after the workflow succeeds.
